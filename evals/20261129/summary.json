@@ -1,0 +1,14 @@
+{
+  "claude": {
+    "before": 6,
+    "after": 3,
+    "tie": 24,
+    "both_bad": 1
+  },
+  "codex": {
+    "before": 3,
+    "after": 8,
+    "tie": 23,
+    "both_bad": 0
+  }
+}

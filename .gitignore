@@ -1,2 +1,8 @@
 .DS_Store
 *.skill
+
+__pycache__/
+*.pyc
+
+# Local exploratory model runs; published evidence lives in evals/20261129/.
+evals/runs/
